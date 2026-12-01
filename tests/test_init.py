@@ -11,13 +11,18 @@ from unittest.mock import AsyncMock, patch
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.const import STATE_UNAVAILABLE
 from homeassistant.helpers import device_registry as dr
+from homeassistant.helpers import entity_registry as er
 
 from custom_components.sa_ezycheck.api import SaEzycheckConnectionError
 from custom_components.sa_ezycheck.binary_sensor import (
     BINARY_SENSORS,
     SaEzycheckBinarySensor,
 )
-from custom_components.sa_ezycheck.const import device_identifier
+from custom_components.sa_ezycheck.const import (
+    DOMAIN,
+    device_identifier,
+    entity_unique_id,
+)
 from custom_components.sa_ezycheck.sensor import SENSORS, SaEzycheckSensor
 
 from .conftest import FETCH_TARGET, FIRST_DEVICE_ID, INVALID_PLATE_RESPONSE, PLATE
@@ -102,3 +107,25 @@ async def test_entities_have_no_value_when_the_vehicle_is_no_longer_reported(
     assert sensor.extra_state_attributes is None
     assert not binary_sensor.available
     assert binary_sensor.is_on is None
+
+
+async def test_setup_removes_the_retired_inspection_expired_entity(
+    hass: HomeAssistant, mock_config_entry: MockConfigEntry, mock_fetch: AsyncMock
+) -> None:
+    mock_config_entry.add_to_hass(hass)
+    registry = er.async_get(hass)
+    retired = registry.async_get_or_create(
+        "binary_sensor",
+        DOMAIN,
+        entity_unique_id(
+            mock_config_entry.entry_id, FIRST_DEVICE_ID, "inspection_expired"
+        ),
+        config_entry=mock_config_entry,
+    )
+
+    await hass.config_entries.async_setup(mock_config_entry.entry_id)
+    await hass.async_block_till_done()
+
+    assert mock_config_entry.state is ConfigEntryState.LOADED
+    assert registry.async_get(retired.entity_id) is None
+    assert hass.states.get(f"sensor.{PLATE.lower()}_make") is not None

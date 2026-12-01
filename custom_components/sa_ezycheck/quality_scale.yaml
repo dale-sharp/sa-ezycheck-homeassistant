@@ -160,7 +160,7 @@ rules:
     comment: Dates, durations and problem flags use device classes where one fits.
   entity-disabled-by-default:
     status: done
-    comment: The masked VIN, inspection expired flag and inspection calendar are disabled by default.
+    comment: The masked VIN and inspection calendar are disabled by default.
   entity-translations:
     status: done
     comment: Every entity has a translation key and a name in strings.json.

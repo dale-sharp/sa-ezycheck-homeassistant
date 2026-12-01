@@ -69,14 +69,10 @@ async def test_entity_states(
     assert _state(hass, entity_id).state == state
 
 
-@pytest.mark.parametrize(
-    ("platform", "key"),
-    [("sensor", "masked_vin"), ("binary_sensor", "inspection_expired")],
-)
-async def test_noisy_entities_are_disabled_by_default(
-    hass: HomeAssistant, init_integration: MockConfigEntry, platform: str, key: str
+async def test_masked_vin_is_disabled_by_default(
+    hass: HomeAssistant, init_integration: MockConfigEntry
 ) -> None:
-    entity_id = _entity_id(hass, init_integration, platform, key)
+    entity_id = _entity_id(hass, init_integration, "sensor", "masked_vin")
 
     registry_entry = er.async_get(hass).async_get(entity_id)
     assert registry_entry is not None

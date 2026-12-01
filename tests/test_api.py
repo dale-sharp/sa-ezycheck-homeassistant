@@ -66,7 +66,6 @@ def test_parse_payload_maps_the_vehicle(payload_text: str) -> None:
         "masked_vin": "**************0000",
         "expiry_date": date(2026, 11, 2),
         "inspection_due_date": None,
-        "inspection_expired": True,
         "incident": False,
         "pending_suspension": False,
         "registered": True,
