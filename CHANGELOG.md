@@ -17,7 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Refreshed the development and CI dependencies. Nothing in the shipped integration
   changes.
-  - `ty` 0.0.107 to 0.0.110.
+  - `ruff` 0.17.3 to 0.17.6 and `ty` 0.0.95 to 0.0.110. The `ty` rule
+    `invalid-property-type-override` is now named `incompatible-property-override` in
+    `pyproject.toml`.
+  - `astral-sh/setup-uv` 10.3.2 to 10.4.0 and `softprops/action-gh-release` 3.0.3 to
+    3.0.4 in the workflows.
   - The pinned `home-assistant/actions/hassfest` commit in the Validate workflow.
 
 ---
