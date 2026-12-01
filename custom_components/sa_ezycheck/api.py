@@ -47,7 +47,6 @@ _DATE_FIELDS = {
 # registration.
 _UNREGISTERED = "UNREGISTERED"
 _FLAG_FIELDS = {
-    "inspection_expired": "inspectionExpired",
     "incident": "incidentInd",
     "pending_suspension": "pendingSuspensionInd",
 }

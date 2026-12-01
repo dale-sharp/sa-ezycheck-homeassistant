@@ -1,6 +1,6 @@
 # Copyright (C) 2026 dale-sharp
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""Binary sensors for registration, inspection, incident and suspension flags."""
+"""Binary sensors for the registration, incident and suspension flags."""
 
 from __future__ import annotations
 
@@ -27,13 +27,6 @@ PARALLEL_UPDATES = 0
 
 BINARY_SENSORS: tuple[BinarySensorEntityDescription, ...] = (
     BinarySensorEntityDescription(key="registered", translation_key="registered"),
-    BinarySensorEntityDescription(
-        key="inspection_expired",
-        translation_key="inspection_expired",
-        device_class=BinarySensorDeviceClass.PROBLEM,
-        # Reports YES for ordinary vehicles that are not subject to inspection.
-        entity_registry_enabled_default=False,
-    ),
     BinarySensorEntityDescription(
         key="incident",
         translation_key="incident",

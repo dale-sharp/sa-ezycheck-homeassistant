@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [0.2.0] - 2026-12-02
+
 ### Added
 
 - Brand icon and logo for the integration, by Amber McMahon.
@@ -25,6 +29,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `astral-sh/setup-uv` 10.3.2 to 10.4.0 and `softprops/action-gh-release` 3.0.3 to
     3.0.4 in the workflows.
   - The pinned `home-assistant/actions/hassfest` commit in the Validate workflow.
+
+### Removed
+
+- The `inspection expired` binary sensor. The service reports `inspectionExpired` as `YES`
+  for ordinary and heavy vehicles alike, even when no inspection date is set, so the value
+  carries no information. The entity is removed from the entity registry on the next
+  restart or reload. The inspection due sensor and calendar are unchanged.
 
 ---
 

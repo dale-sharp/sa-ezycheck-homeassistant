@@ -75,7 +75,6 @@ Each vehicle is one device named after its plate, with the vehicle make as the m
 | `binary_sensor.abc123_registered` | The vehicle has a registration expiry date. |
 | `binary_sensor.abc123_incident` | The service flags an incident against the vehicle. |
 | `binary_sensor.abc123_pending_suspension` | A suspension is pending. |
-| `binary_sensor.abc123_inspection_expired` | The service reports the inspection as expired. Disabled by default: it reads `YES` for ordinary vehicles that are not subject to inspection. |
 
 A flag the service does not report shows as unknown.
 
@@ -118,7 +117,7 @@ automation:
 - The endpoint is undocumented. It may change or stop working at any time, and there is no support channel for it.
 - The service reports no quota, so the polling interval has a 60 minute floor to stay polite.
 - Only the data the check publishes is available. There is no way to renew a registration or see owner details.
-- The service reports `inspectionExpired` as `YES` for many ordinary vehicles, which is why that binary sensor is disabled by default.
+- The service's `inspectionExpired` flag reads `YES` for ordinary and heavy vehicles alike, even when no inspection is due, so it tells you nothing and is not exposed.
 - Values such as the make are shown as the service writes them, in capitals.
 
 ## Troubleshooting

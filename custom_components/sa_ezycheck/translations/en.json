@@ -97,9 +97,6 @@
       "registered": {
         "name": "Registered"
       },
-      "inspection_expired": {
-        "name": "Inspection expired"
-      },
       "incident": {
         "name": "Incident"
       },
