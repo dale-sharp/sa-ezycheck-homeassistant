@@ -10,10 +10,8 @@ rules:
       60 minute floor, configurable in the options flow. The days-until-expiry sensor and
       the calendars need no extra requests.
   brands:
-    status: todo
-    comment: >-
-      brand/icon.png is still a generated placeholder. Replace it with real artwork
-      before the first release.
+    status: done
+    comment: brand/ holds the integration's icon.png and logo.png.
   common-modules:
     status: done
     comment: The coordinator is in coordinator.py and the base entity in entity.py.

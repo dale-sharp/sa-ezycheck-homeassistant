@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Brand icon and logo for the integration, by Amber McMahon.
+- The integration now declares the `platinum` quality scale in `manifest.json`, and the
+  `brands` rule in `quality_scale.yaml` is done.
 
 ### Changed
 
