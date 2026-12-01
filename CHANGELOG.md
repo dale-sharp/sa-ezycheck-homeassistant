@@ -9,6 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Brand icon and logo for the integration, by Amber McMahon.
+- The integration now declares the `platinum` quality scale in `manifest.json`, and the
+  `brands` rule in `quality_scale.yaml` is done.
+
+### Changed
+
+- Refreshed the development and CI dependencies. Nothing in the shipped integration
+  changes.
+  - `ruff` 0.17.3 to 0.17.6 and `ty` 0.0.95 to 0.0.110. The `ty` rule
+    `invalid-property-type-override` is now named `incompatible-property-override` in
+    `pyproject.toml`.
+  - `astral-sh/setup-uv` 10.3.2 to 10.4.0 and `softprops/action-gh-release` 3.0.3 to
+    3.0.4 in the workflows.
+  - The pinned `home-assistant/actions/hassfest` commit in the Validate workflow.
+
 ---
 
 ## [0.1.1] - 2026-11-02
