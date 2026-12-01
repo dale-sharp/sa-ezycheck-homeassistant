@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Brand icon and logo for the integration, by Amber McMahon.
+
 ---
 
 ## [0.1.1] - 2026-11-02
