@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Brand icon and logo for the integration, by Amber McMahon.
 
+### Changed
+
+- Refreshed the development and CI dependencies. Nothing in the shipped integration
+  changes.
+  - `ty` 0.0.107 to 0.0.110.
+  - The pinned `home-assistant/actions/hassfest` commit in the Validate workflow.
+
 ---
 
 ## [0.1.1] - 2026-11-02
