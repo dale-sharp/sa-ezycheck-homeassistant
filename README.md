@@ -1,8 +1,14 @@
+![logo](https://github.com/dale-sharp/sa-ezycheck-homeassistant/blob/main/custom_components/sa_ezycheck/brand/logo.png)
+
 # SA EzyCheck
 
-[![hacs][hacs-badge]][hacs-url]
+[![Lint](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/lint.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/lint.yml)
+[![Validate](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/validate.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/validate.yml)
+[![Release](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/release.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/release.yml)
 
 Track South Australian vehicle registration expiry, CTP insurer, inspection status and more from South Australia's public registration check.
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=dale-sharp&repository=sa-ezycheck-homeassistant&category=integration)
 
 > [!WARNING]
 > **Read this first.**
@@ -53,6 +59,10 @@ The plate's format is checked first, then the service confirms it before the ent
 
 Each vehicle is one device named after its plate, with the vehicle make as the manufacturer and the body type as the model. Entity IDs follow the device name, so for plate `ABC123` the entities are `sensor.abc123_<name>` and `binary_sensor.abc123_<name>`.
 
+![An example dashboard showing a vehicle's make, body type, colour, plate type, CTP insurer, premium class, registration status and expiry](https://raw.githubusercontent.com/dale-sharp/sa-ezycheck-homeassistant/main/images/demo_dashboard.png)
+
+*An example dashboard built from one vehicle's entities, with `PLATENO` in place of the plate.*
+
 ### Sensors
 
 | Entity | State |
@@ -86,6 +96,10 @@ A flag the service does not report shows as unknown.
 | `calendar.abc123_inspection` | An all-day event on the inspection due date, titled `ABC123 inspection due`, when the service reports one. Disabled by default; enable it from the entity's settings if you want it. |
 
 The calendars update with each poll. They appear in Home Assistant's Calendar dashboard and can be used with calendar triggers, for example to be reminded a week before the expiry date.
+
+![Home Assistant's calendar showing an all-day registration expiry event](https://raw.githubusercontent.com/dale-sharp/sa-ezycheck-homeassistant/main/images/demo_calendar.png)
+
+*The registration calendar in Home Assistant's Calendar dashboard.*
 
 ## How data is updated
 
@@ -170,6 +184,3 @@ I have professional experience in the area this project covers. Mostly I use AI 
 ## License
 
 Released under the AGPL-3.0-or-later license. See [LICENSE](LICENSE).
-
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-orange.svg
-[hacs-url]: https://github.com/hacs/integration
