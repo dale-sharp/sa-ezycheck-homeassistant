@@ -184,6 +184,3 @@ I have professional experience in the area this project covers. Mostly I use AI 
 ## License
 
 Released under the AGPL-3.0-or-later license. See [LICENSE](LICENSE).
-
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-orange.svg
-[hacs-url]: https://github.com/hacs/integration
