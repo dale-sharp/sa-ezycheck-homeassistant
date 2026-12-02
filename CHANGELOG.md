@@ -9,10 +9,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
-
-- README screenshots of an example dashboard and the registration calendar.
-
 ---
 
 ## [0.2.0] - 2026-12-02
