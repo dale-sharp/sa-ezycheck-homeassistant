@@ -53,6 +53,10 @@ The plate's format is checked first, then the service confirms it before the ent
 
 Each vehicle is one device named after its plate, with the vehicle make as the manufacturer and the body type as the model. Entity IDs follow the device name, so for plate `ABC123` the entities are `sensor.abc123_<name>` and `binary_sensor.abc123_<name>`.
 
+![An example dashboard showing a vehicle's make, body type, colour, plate type, CTP insurer, premium class, registration status and expiry](https://raw.githubusercontent.com/dale-sharp/sa-ezycheck-homeassistant/main/images/demo_dashboard.png)
+
+*An example dashboard built from one vehicle's entities, with `PLATENO` in place of the plate.*
+
 ### Sensors
 
 | Entity | State |
@@ -86,6 +90,10 @@ A flag the service does not report shows as unknown.
 | `calendar.abc123_inspection` | An all-day event on the inspection due date, titled `ABC123 inspection due`, when the service reports one. Disabled by default; enable it from the entity's settings if you want it. |
 
 The calendars update with each poll. They appear in Home Assistant's Calendar dashboard and can be used with calendar triggers, for example to be reminded a week before the expiry date.
+
+![Home Assistant's calendar showing an all-day registration expiry event](https://raw.githubusercontent.com/dale-sharp/sa-ezycheck-homeassistant/main/images/demo_calendar.png)
+
+*The registration calendar in Home Assistant's Calendar dashboard.*
 
 ## How data is updated
 
