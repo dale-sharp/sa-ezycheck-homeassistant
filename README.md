@@ -1,8 +1,14 @@
+![logo](https://github.com/dale-sharp/sa-ezycheck-homeassistant/blob/main/custom_components/sa_ezycheck/brand/logo.png)
+
 # SA EzyCheck
 
-[![hacs][hacs-badge]][hacs-url]
+[![Lint](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/lint.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/lint.yml)
+[![Validate](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/validate.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/validate.yml)
+[![Release](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/release.yml/badge.svg)](https://github.com/dale-sharp/sa-ezycheck-homeassistant/actions/workflows/release.yml)
 
 Track South Australian vehicle registration expiry, CTP insurer, inspection status and more from South Australia's public registration check.
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=dale-sharp&repository=sa-ezycheck-homeassistant&category=integration)
 
 > [!WARNING]
 > **Read this first.**
